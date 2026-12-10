@@ -1,8 +1,9 @@
 (function(){
   var isSv=document.documentElement.lang==='sv';
-  var path=location.pathname.replace(/\/+$/,'')||'/';
-  var currentEn=isSv?path.replace(/^\/sv(?=\/|$)/,'')||'/':path;
-  var currentSv=isSv?path:(path==='/'?'/sv/':'/sv'+path+'/');
+  var rawPath=location.pathname||'/';
+  var currentEn=isSv?rawPath.replace(/^\/sv(?=\/|$)/,'')||'/':rawPath;
+  if(currentEn!=='/'&&!currentEn.endsWith('/'))currentEn+='/';
+  var currentSv=isSv?rawPath:(currentEn==='/'?'/sv/':'/sv'+currentEn);
   if(!isSv){
     var nav=document.querySelector('#site-nav');
     if(nav&&!nav.querySelector('[data-language-switch]')){
