@@ -1,15 +1,16 @@
-You, Me & Cloudflare Pages preview package
+YouMeAnd | static site for Cloudflare Pages
 
-Files:
-- index.html (Swedish default)
-- en/index.html (English version)
-- images/thomas-celina.jpeg
+Pages (English, NY VINKEL structure, Dec 2026):
+- /                           Home
+- /approach/                  Our approach
+- /about/                     About us
+- /coaching/                  Coaching
+- /the-relationship-project/  The Relationship Project (signature offer, no public price)
+- /insights/                  Insights (essays in preparation)
+- /contact/                   Contact + enquiry form (opens the visitor's email app, nothing stored)
+- /assets/site.css, /assets/site.js shared styles and script
+- /en/ redirects to / (see _redirects)
 
-Language navigation links Swedish at / and English at /en/.
+Cloudflare Pages settings: Framework preset None, no build command, output directory /.
 
-Suggested Cloudflare Pages settings:
-- Framework preset: None
-- Build command: (leave empty)
-- Build output directory: /
-
-This branch and PR are preview-only. Do not merge, change DNS, or replace the current site until Thomas explicitly approves with “Go Live”.
+Work via branch + PR. Do not merge, change DNS, or replace the live site until Thomas or Celina explicitly writes "Go Live".
